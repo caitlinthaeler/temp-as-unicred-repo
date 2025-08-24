@@ -16,25 +16,25 @@ export default function Navbar() {
         </Link>
       </Button>
       <Button variant="link">
-        <Link className="flex flex-row items-center gap-2" href="/">
+        <Link className="flex flex-row items-center gap-2" href="/studygroups">
             <PeopleIcon size={16} />
             Study Groups
         </Link>
       </Button>
       <Button variant="link">
-        <Link className="flex flex-row items-center gap-2" href="/">
+        <Link className="flex flex-row items-center gap-2" href="/notes">
             <BookIcon size={16} />
             Notes...
         </Link>
       </Button>
       <Button variant="link">
-        <Link className="flex flex-row items-center gap-2" href="/">
+        <Link className="flex flex-row items-center gap-2" href="/leaderboard">
             <TrophyIcon size={16} />
             Leaderboard
         </Link>
       </Button>
        <Button variant="link">
-        <Link className="flex flex-row items-center gap-2" href="/">
+        <Link className="flex flex-row items-center gap-2" href="/rewards">
             <GiftIcon size={16} />
             Rewards
         </Link>
